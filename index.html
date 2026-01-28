@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <h2 class="logo">CINEMA</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="bookings.html">Bookings</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeBtn">🌙</button>
+    </nav>
+
+    <header class="hero">
+      <h1>Now Showing</h1>
+      <p>Book your favorite movie seats instantly</p>
+      <a class="btn" href="#movies">Book Now</a>
+    </header>
+
+    <section id="movies" class="movies">
+      <h2>Available Movies</h2>
+
+      <div class="movie-grid">
+        <div class="movie-card" onclick="goBooking('Avengers', 250)">
+          <img src="images/avengers.jpg" alt="Avengers Poster" />
+          <h3>Avengers</h3>
+          <p>₹250</p>
+        </div>
+
+        <div class="movie-card" onclick="goBooking('Interstellar', 300)">
+          <img src="images/interstellar.jpg" alt="Interstellar Poster" />
+          <h3>Interstellar</h3>
+          <p>₹300</p>
+        </div>
+
+        <div class="movie-card" onclick="goBooking('Joker', 200)">
+          <img src="images/joker.jpg" alt="Joker Poster" />
+          <h3>Joker</h3>
+          <p>₹200</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="info-section">
+      <h2>About Us</h2>
+      <p>
+        Welcome to CINEMA Booking! This platform helps users book movie tickets
+        easily with interactive seat selection. Our goal is to provide a smooth
+        and modern cinema booking experience.
+      </p>
+    </section>
+
+    <section id="contact" class="info-section">
+      <h2>Contact Us</h2>
+      <p>Email: support@Harshcinema.com</p>
+      <p>Phone: +91 98765 43XXX</p>
+      <p>Location: Kharagpur, India</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Cinema Booking</p>
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms & Conditions</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
